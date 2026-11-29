@@ -18,8 +18,7 @@ import {
 // SENTINELX AI BACKEND URL
 // =====================================================
 
-const BASE_URL = "https://daffodil-partly-seclusion.ngrok-free.dev";
-
+const BASE_URL = "https://sentinelx-ai-shreya-266630.onrender.com";
 // =====================================================
 // APP
 // =====================================================
